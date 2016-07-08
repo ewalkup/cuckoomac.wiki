@@ -1,5 +1,7 @@
 The overarching goal of this project is to create support for analyzing Mac OS X files in the Cuckoo Sandbox (<a>http://cuckoosandbox.org/</a>). When this was done in the summer of 2014, Cuckoo had no analysis capabilities on Mac, but it could be installed on a host Mac. The main scope of the project was to add in a darwin analyzer to work with the existing framework.
 
+This is mirrored on the official Sandia GitHub here: https://github.com/sandialabs/mac-sandbox 
+
 # Instructions
 * [How to Set Up Cuckoo](CuckooSetup)
 * [How to Set Up a VM](VirtualMachineSetup)
